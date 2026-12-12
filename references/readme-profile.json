@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 418｜Quiet Deboss: keeps the photograph in the upper half and turns its main subject into a large abstract emblem of arcs, wedges and parallel strokes in a blind-debossed geometric poster below. The near-white matte ground, image and lettering share one pale hue drawn from the photo, visible through shallow relief, recessed shadows and edge highlights. A diagonal emblem balances a large title above with a text block at lower right; narrow margins keep the page orderly. Short side poetry and small English accompany the carved lettering. Outputs PNG top-bottom comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-418 or asks for a quiet, pastel monochrome debossed geometric poster from a photo.",
+  "short_description": "素压几何：把照片主体化作近白底上的单色凹刻几何符号",
+  "zh-CN": {
+    "name": "素压几何",
+    "tagline": "把照片主体化作近白底上的单色凹刻几何符号。",
+    "look": "上半保留原照片的真实摄影样貌。下半以照片主色调成近白的单色哑光底，主体被概括成沿对角线展开的弧线、楔形和短平行线，靠浅浮雕、凹槽阴影和棱边高光显形。顶部的大标题与右下字块斜向配重，侧边有两行短诗，另配小号英文；文字和图形同色同质。",
+    "traits": [
+      "近白哑光单色底",
+      "素压凹刻与浅浮雕",
+      "弧线楔形几何符号",
+      "对角线构图",
+      "同色刻字"
+    ],
+    "good": [
+      "主体轮廓清楚的静物，如白色花瓶、茶杯",
+      "线条简洁的建筑局部和墙面光影",
+      "单个植物、花朵或动物的照片"
+    ],
+    "poor": [
+      "需要保留复杂场景中所有细节的照片",
+      "色彩繁杂且依赖强烈对比的画面",
+      "需要在设计部分呈现清晰照片质感的需求"
+    ]
+  },
+  "en": {
+    "name": "Quiet Deboss",
+    "tagline": "Turns the main subject into a pale, debossed geometric emblem beneath the photograph.",
+    "look": "The upper half keeps the photograph's true photographic look. Below, the subject becomes a large diagonal emblem of arcs, wedges and short parallel strokes on a near-white matte ground tinted with the photo's main hue. Shallow relief, recessed shadows and highlights along the edges reveal the image and lettering, all in the same material and colour. A large title at the top balances a text block at lower right, with a two-line short poem at the side and small English beside it.",
+    "traits": [
+      "Near-white matte monochrome",
+      "Blind deboss and low relief",
+      "Arcs and wedge emblem",
+      "Diagonal composition",
+      "Same-colour lettering"
+    ],
+    "good": [
+      "A single still life with a clear shape, such as a vase or cup",
+      "Simple building details with light and shadow",
+      "A single flower, plant or animal"
+    ],
+    "poor": [
+      "Photos whose appeal depends on every detail in a complex scene",
+      "Colourful scenes that need strong contrast",
+      "Requests to keep a photographic look in the lower design"
+    ]
+  },
+  "ja": {
+    "name": "静かな空押し",
+    "tagline": "写真の主体を、淡い色の空押しによる幾何学的な図形にまとめます。",
+    "look": "上半分には写真本来の写真的な姿が残ります。下半分では、写真の主な色を淡くした近白色のマットな地に、主体を弧やくさび形、短い平行線からなる大きな斜めの図形として表します。浅い浮き彫りやくぼみの影、縁のハイライトによって、図形も文字も同じ色と質感で浮かびます。上部の大きな見出しと右下の文字が斜めに釣り合い、脇には短い詩と小さな英語が添えられます。",
+    "traits": [
+      "近白色のマットな単色",
+      "空押しと浅い浮き彫り",
+      "弧とくさび形の図形",
+      "斜めの構図",
+      "同色の文字"
+    ],
+    "good": [
+      "花瓶やカップなど形の分かりやすい静物",
+      "光と影が見える簡潔な建物の一部",
+      "花や植物、動物を一つ写した写真"
+    ],
+    "poor": [
+      "複雑な場面の細部をすべて残したい写真",
+      "強い色の対比が見どころの画面",
+      "下部も写真らしい見た目にしたい場合"
+    ]
+  },
+  "ko": {
+    "name": "고요한 엠보싱",
+    "tagline": "사진 속 주체를 옅은 단색의 압인 기하학 문양으로 바꿉니다.",
+    "look": "위쪽 절반에는 사진의 실제 촬영 느낌이 유지됩니다. 아래쪽에서는 사진의 주요 색을 거의 흰색에 가깝게 옅게 만든 무광 바탕 위에 주체를 호와 쐐기, 짧은 평행선으로 이루어진 큰 대각선 문양으로 표현합니다. 얕은 양각과 오목한 그림자, 가장자리의 빛으로 그림과 글자가 같은 색과 재질로 드러납니다. 위쪽의 큰 제목과 오른쪽 아래 글자 덩어리가 대각선으로 균형을 이루고, 옆에는 짧은 시 두 줄과 작은 영어 문구가 놓입니다.",
+    "traits": [
+      "거의 흰색의 무광 단색",
+      "압인과 얕은 부조",
+      "호와 쐐기형 문양",
+      "대각선 구성",
+      "같은 색의 글자"
+    ],
+    "good": [
+      "꽃병이나 컵처럼 형태가 분명한 정물",
+      "빛과 그림자가 드러나는 단순한 건축 일부",
+      "꽃, 식물 또는 동물 하나를 담은 사진"
+    ],
+    "poor": [
+      "복잡한 장면의 세부를 모두 살려야 하는 사진",
+      "강한 색 대비가 핵심인 장면",
+      "아래 디자인도 사진처럼 보여야 하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "نقش هادئ غائر",
+    "tagline": "يحوّل العنصر الرئيسي في الصورة إلى شكل هندسي غائر بلون باهت.",
+    "look": "يحتفظ النصف العلوي بمظهر الصورة الفوتوغرافي الحقيقي. وفي النصف السفلي يتحول العنصر إلى شكل تجريدي كبير يمتد قطرياً، مؤلف من أقواس وأوتاد وخطوط قصيرة متوازية، فوق أرضية مطفية تكاد تكون بيضاء بلون مستمد من الصورة. تكشفه النقوش الغائرة والظلال الخفيفة واللمعات على الحواف، وتظهر الصورة والحروف بلون ومادة واحدة. يتوازن عنوان كبير في الأعلى مع كتلة نصية أسفل اليمين، وترافقهما قصيدة قصيرة من سطرين ونص إنجليزي صغير.",
+    "traits": [
+      "أرضية مطفية شبه بيضاء",
+      "نقش غائر وبروز خفيف",
+      "أقواس وأشكال وتدية",
+      "تكوين قطري",
+      "حروف بلون واحد"
+    ],
+    "good": [
+      "لقطة لشيء منفرد واضح الشكل مثل مزهرية أو فنجان",
+      "تفاصيل معمارية بسيطة يظهر فيها الضوء والظل",
+      "صورة لزهرة أو نبات أو حيوان واحد"
+    ],
+    "poor": [
+      "صور تتطلب الحفاظ على تفاصيل مشهد معقد بالكامل",
+      "مشاهد تعتمد على تباين لوني قوي",
+      "طلب إبقاء المظهر الفوتوغرافي في التصميم السفلي"
+    ]
+  }
+}

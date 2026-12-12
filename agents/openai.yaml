@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 418"
+  short_description: "素压几何：把照片主体化作近白底上的单色凹刻几何符号"
+  default_prompt: "Use $xxd-panel-418 to turn my photo into Quiet Deboss artwork."
