@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 418｜Quiet Deboss: keeps the photograph in the upper half and turns its main subject into a large abstract emblem of arcs, wedges and parallel strokes in a blind-debossed geometric poster below. The near-white matte ground, image and lettering share one pale hue drawn from the photo, visible through shallow relief, recessed shadows and edge highlights. A diagonal emblem balances a large title above with a text block at lower right; narrow margins keep the page orderly. Short side poetry and small English accompany the carved lettering. Outputs PNG top-bottom comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-418 or asks for a quiet, pastel monochrome debossed geometric poster from a photo.",
-  "short_description": "素压几何：把照片主体化作近白底上的单色凹刻几何符号",
+  "short_description": "淡彩几何纹·无墨压凹·石膏饰面板：把照片主体化作近白底上的单色凹刻几何符号",
   "zh-CN": {
-    "name": "素压几何",
+    "name": "淡彩几何纹·无墨压凹·石膏饰面板",
+    "old_name": "素压几何",
+    "open": "下半幅像一块压过模的淡色石膏，字和图都嵌在平面里。它不涂颜料，全靠侧光扫出凹槽和亮边。",
+    "points": [
+      {
+        "title": "猫胡须也站对了队",
+        "text": "睡着的橘猫那张，猫胡须刻成了几道斜着的平行凹槽。它们正好顺着猫头轮廓的大弧线，一起往右上斜。斜度这么一对齐，脸上的五官就和外圈轮廓接成了一块。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "浅粉底里的隐形路标",
+        "text": "玫红玫瑰那张，整幅都是浅粉，花茎和两头的斜短线排成了一条斜道。你的视线会先落在中间的大玫瑰上，再顺着花枝和短线滑向右上角，全靠这条斜道领着走。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "这里最要紧的取舍，是把多色和重反差都舍掉，只留一种近白的主色。它要留住的是无墨压凹，不沾油墨，只凭侧光把凹槽和亮边扫出来。等颜色退了场，字和图才像从同一块底料上刻出来的。",
+    "trick_prompt": "近白哑光单色底，主体化为斜贯画面的弧线与楔形浮雕；采用无墨压凹与侧光投影，图、字与底面同色，只凭凹槽阴影和棱口高光显形。",
+    "when": "照片里带弧线或者有斜势的时候用：一束花、一只睡着的猫，或者椅子上看书的人。",
     "tagline": "把照片主体化作近白底上的单色凹刻几何符号。",
     "look": "上半保留原照片的真实摄影样貌。下半以照片主色调成近白的单色哑光底，主体被概括成沿对角线展开的弧线、楔形和短平行线，靠浅浮雕、凹槽阴影和棱边高光显形。顶部的大标题与右下字块斜向配重，侧边有两行短诗，另配小号英文；文字和图形同色同质。",
     "traits": [
